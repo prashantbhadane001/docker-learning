@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.key
+*.pem
+*.log
+datasets/
+uploads/

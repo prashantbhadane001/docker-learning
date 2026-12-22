@@ -1,0 +1,9 @@
+flowchart TD
+A[Push] --> B[Build and test]
+B --> C{Passed?}
+C -->|No| D[Report logs]
+C -->|Yes| E[Scan and publish]
+E --> F[Deploy]
+F --> G{Healthy?}
+G -->|No| H[Investigate rollback]
+G -->|Yes| I[Release]

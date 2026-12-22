@@ -1,0 +1,31 @@
+# Phase 14 · Enterprise RAG capstone
+
+Planned only.
+
+[Course](../README.md) · [Reading](revision.md) · [Exercises](exercises.md) · [Questions](doubts-and-answers.md) · [Interview](interview-questions.md)
+
+- [ ] [14.1 · Problem statement](lesson-01-problem-statement/README.md)
+- [ ] [14.2 · System architecture](lesson-02-system-architecture/README.md)
+- [ ] [14.3 · Project structure](lesson-03-project-structure/README.md)
+- [ ] [14.4 · FastAPI backend](lesson-04-fastapi-backend/README.md)
+- [ ] [14.5 · Frontend application](lesson-05-frontend-application/README.md)
+- [ ] [14.6 · PostgreSQL database](lesson-06-postgresql-database/README.md)
+- [ ] [14.7 · Redis cache](lesson-07-redis-cache/README.md)
+- [ ] [14.8 · Qdrant vector database](lesson-08-qdrant-vector-database/README.md)
+- [ ] [14.9 · Document upload and storage](lesson-09-document-upload-and-storage/README.md)
+- [ ] [14.10 · Document processing](lesson-10-document-processing/README.md)
+- [ ] [14.11 · Background workers](lesson-11-background-workers/README.md)
+- [ ] [14.12 · Embedding service](lesson-12-embedding-service/README.md)
+- [ ] [14.13 · Llm integration](lesson-13-llm-integration/README.md)
+- [ ] [14.14 · RAG retrieval pipeline](lesson-14-rag-retrieval-pipeline/README.md)
+- [ ] [14.15 · Dockerfiles for services](lesson-15-dockerfiles-for-services/README.md)
+- [ ] [14.16 · Complete Docker compose](lesson-16-complete-docker-compose/README.md)
+- [ ] [14.17 · Networking and storage](lesson-17-networking-and-storage/README.md)
+- [ ] [14.18 · Secrets and security](lesson-18-secrets-and-security/README.md)
+- [ ] [14.19 · Testing and debugging](lesson-19-testing-and-debugging/README.md)
+- [ ] [14.20 · Resource optimization](lesson-20-resource-optimization/README.md)
+- [ ] [14.21 · Nginx and HTTPS](lesson-21-nginx-and-https/README.md)
+- [ ] [14.22 · GitHub actions CI/CD](lesson-22-github-actions-cicd/README.md)
+- [ ] [14.23 · Cloud deployment](lesson-23-cloud-deployment/README.md)
+- [ ] [14.24 · Monitoring and recovery](lesson-24-monitoring-and-recovery/README.md)
+- [ ] [14.25 · Complete end to end project](lesson-25-complete-end-to-end-project/README.md)

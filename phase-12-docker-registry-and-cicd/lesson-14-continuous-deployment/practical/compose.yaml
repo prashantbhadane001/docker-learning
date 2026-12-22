@@ -1,0 +1,6 @@
+services:
+  backend:
+    image: ghcr.io/prashant/ai-backend:${IMAGE_TAG}
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped

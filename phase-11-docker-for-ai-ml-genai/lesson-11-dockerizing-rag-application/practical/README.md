@@ -1,0 +1,1 @@
+Architecture example only. Requires your own backend/Dockerfile, a backend implementation that reads POSTGRES_PASSWORD_FILE and a local secrets/db_password.txt. The diagram also shows a future worker. This Compose example does not implement ingestion or authentication.

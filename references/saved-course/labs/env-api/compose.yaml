@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:${APP_PORT}:8000"
+    environment:
+      APP_NAME: ${APP_NAME}
+      MODEL_NAME: ${MODEL_NAME}
+      TOP_K: ${TOP_K}

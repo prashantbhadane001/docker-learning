@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    secrets:
+      - openai_key
+secrets:
+  openai_key:
+    file: ./secrets/openai_key.txt

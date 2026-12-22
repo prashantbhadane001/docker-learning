@@ -1,0 +1,32 @@
+# Phase 07 · Dockerfile in depth
+
+Related saved notes · original text incomplete.
+
+[Course](../README.md) · [Reading](revision.md) · [Exercises](exercises.md) · [Questions](doubts-and-answers.md) · [Interview](interview-questions.md)
+
+- [ ] [7.1 · Dockerfile fundamentals](lesson-01-dockerfile-fundamentals/README.md)
+- [ ] [7.2 · From](lesson-02-from/README.md)
+- [ ] [7.3 · WORKDIR](lesson-03-workdir/README.md)
+- [ ] [7.4 · Copy](lesson-04-copy/README.md)
+- [ ] [7.5 · Add](lesson-05-add/README.md)
+- [ ] [7.6 · Copy vs add](lesson-06-copy-vs-add/README.md)
+- [ ] [7.7 · Run](lesson-07-run/README.md)
+- [ ] [7.8 · CMD](lesson-08-cmd/README.md)
+- [ ] [7.9 · ENTRYPOINT](lesson-09-entrypoint/README.md)
+- [ ] [7.10 · CMD vs ENTRYPOINT](lesson-10-cmd-vs-entrypoint/README.md)
+- [ ] [7.11 · Run vs CMD vs ENTRYPOINT](lesson-11-run-vs-cmd-vs-entrypoint/README.md)
+- [ ] [7.12 · ENV](lesson-12-env/README.md)
+- [ ] [7.13 · ARG](lesson-13-arg/README.md)
+- [ ] [7.14 · ARG vs ENV](lesson-14-arg-vs-env/README.md)
+- [ ] [7.15 · Expose](lesson-15-expose/README.md)
+- [ ] [7.16 · User](lesson-16-user/README.md)
+- [ ] [7.17 · Volume](lesson-17-volume/README.md)
+- [ ] [7.18 · Label](lesson-18-label/README.md)
+- [ ] [7.19 · HEALTHCHECK](lesson-19-healthcheck/README.md)
+- [ ] [7.20 · Shell vs exec form](lesson-20-shell-vs-exec-form/README.md)
+- [ ] [7.21 · Build context](lesson-21-build-context/README.md)
+- [ ] [7.22 · Dockerignore](lesson-22-dockerignore/README.md)
+- [ ] [7.23 · Image layers](lesson-23-image-layers/README.md)
+- [ ] [7.24 · Build cache](lesson-24-build-cache/README.md)
+- [ ] [7.25 · Writing Dockerfile independently](lesson-25-writing-dockerfile-independently/README.md)
+- [ ] [7.26 · Production FastAPI Dockerfile](lesson-26-production-fastapi-dockerfile/README.md)

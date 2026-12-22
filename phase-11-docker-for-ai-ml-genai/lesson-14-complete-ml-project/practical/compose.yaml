@@ -1,0 +1,30 @@
+services:
+  trainer:
+    build: .
+    image: docker-ml-project:v1
+    command: ["python", "train.py"]
+    volumes:
+      - ./models:/app/models
+  api:
+    image: docker-ml-project:v1
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./models:/app/models:ro
+    depends_on:
+      trainer:
+        condition: service_completed_successfully
+    read_only: true
+    tmpfs:
+      - /tmp
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

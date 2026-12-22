@@ -1,0 +1,6 @@
+flowchart TD
+A[Dataset] --> B[Trainer]
+B --> C[(Model storage)]
+C --> D[Inference API]
+E[Request] --> D
+D --> F[Prediction]

@@ -1,0 +1,7 @@
+flowchart TD
+A[Dataset] --> B[Random forest]
+B --> C[Evaluation]
+B --> D[(Model folder)]
+D --> E[FastAPI]
+F[30 input features] --> E
+E --> G[Class and probability]

@@ -1,0 +1,11 @@
+flowchart TD
+A[User] --> B[FastAPI]
+B --> C[PostgreSQL]
+B --> D[Redis queue]
+D --> E[Worker]
+E --> F[Embeddings]
+F --> G[(Qdrant)]
+B --> G
+G --> H[Authorized context]
+H --> I[Ollama]
+I --> B

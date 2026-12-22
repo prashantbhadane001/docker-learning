@@ -1,0 +1,7 @@
+services:
+  sentiment:
+    build: .
+    volumes:
+      - hf_cache:/app/hf_cache
+volumes:
+  hf_cache: {}
